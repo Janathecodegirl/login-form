@@ -1,0 +1,192 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+    background-color: rgb(220, 222, 235);
+}
+.form{
+    width: 500px;
+    height: 500px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+}
+.btn-1{
+    border: none;
+    background-color: green;
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.4);
+    margin-left: 5px;
+    padding-left: 14px;
+    padding-right: 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    height: 40px;
+}
+.btn-2{
+    border: none;
+    background-color: rgb(76, 117, 205);
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.4);
+    margin-left: 5px;
+    padding-left: 14px;
+    padding-right: 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    height: 40px;
+    width: 90px;
+}
+.btn-3{
+    border: none;
+    background-color: green;
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.4);
+    margin-left: 5px;
+    padding-left: 14px;
+    padding-right: 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    height: 40px;
+   
+    
+}
+.firstname input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+}
+.secondname input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+}
+.btn{
+    border: none;
+    padding-top: 0;
+    padding-bottom: 0;
+
+}
+.thirdname input{
+    margin-top: 17px;
+     border: none;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+}
+.fourthname input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+}
+.fifthname input{
+    margin-top: 17px;
+     border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+}
+.sixthname input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+}
+.seventhname input{
+     border: none;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+     margin-top: 17px;
+}
+textarea{
+    background-color: transparent;
+    border: 1px solid black;
+    width: 500px;
+    height: 200px;
+}
+.submit-btn{
+    background-image: linear-gradient(to right,rgb(215, 229, 229),rgb(196, 196, 234));
+    height: 50px;
+    text-align: center;
+    padding-top: 8px;
+}
+
+.mbl-btn1{
+    border: none;
+    background-color: green;
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.4);
+    margin-left: 5px;
+    text-wrap: nowrap ;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    height: 40px; 
+}
+.mbl-btn2{
+    border: none;
+    background-color: rgb(76, 117, 205);
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.4);
+    margin-left: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    height: 40px;
+    width: 110px;
+    text-align: center;
+}
+.mbl-btn3{
+    border: none;
+    background-color: green;
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.4);
+    margin-left: 5px;
+    padding-left: 14px;
+    padding-right: 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    height: 40px;
+}
+.fullname input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+    width: 100%;
+}
+.emailid input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+    width: 100%;
+}
+.phoneno input{
+    border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+    width: 100%;
+}
+.education input{
+     border: none;
+    background-color:transparent;
+    border-bottom: 1px solid black;
+    width: 100%;
+}
+.inquiry textarea{
+    background-color: transparent;
+    border: 1px solid black;
+    width: 300px;
+    height: 160px;
+    margin-left: 0px !important;
+}
+.inquiry{
+    padding: 0px !important;
+}
+.submit{
+    background-image: linear-gradient(to right,rgb(215, 237, 237),rgb(179, 179, 230));
+    height: 50px;
+    text-align: center;
+    padding-top: 8px;
+}
